@@ -10,8 +10,21 @@
     <link rel="stylesheet" href="./styles.css">
     <script src="./script.js" defer></script>
   </head>
-  <body>
+  <body class="access-locked">
     <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+    <section class="access-gate" data-access-gate role="dialog" aria-modal="true" aria-labelledby="access-title">
+      <form class="access-form" data-access-form>
+        <p class="eyebrow">Albane &amp; Théo</p>
+        <h1 id="access-title">Accès privé</h1>
+        <p>Veuillez saisir le code d’accès pour découvrir le site.</p>
+        <label for="access-code">Code d’accès</label>
+        <input id="access-code" name="access-code" type="password" autocomplete="off" autocapitalize="characters" spellcheck="false" required>
+        <button type="submit">Entrer</button>
+        <p class="access-error" id="access-error" data-access-error role="alert" hidden>Code incorrect. Veuillez réessayer.</p>
+        <noscript><p>JavaScript est nécessaire pour saisir le code d’accès.</p></noscript>
+      </form>
+    </section>
 
     <header class="site-header" id="accueil">
       <div class="header-content">
