@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Placeholder photo de la péniche</title>
+  <desc id="desc">Image de remplacement pour la péniche La balle au bond.</desc>
+  <rect width="1200" height="800" fill="#d8d4ca"/>
+  <path d="M0 570H1200M0 630H1200" stroke="#111" stroke-width="2" opacity=".25"/>
+  <path d="M180 480H970L850 610H300Z" fill="#111"/>
+  <rect x="360" y="350" width="400" height="130" fill="#f3f0e8" stroke="#111" stroke-width="3"/>
+  <rect x="440" y="270" width="190" height="80" fill="#2773f5"/>
+  <path d="M535 270V150M535 150L700 230" fill="none" stroke="#111" stroke-width="3"/>
+  <text x="70" y="110" fill="#111" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" letter-spacing="3">LA BALLE AU BOND</text>
+  <text x="70" y="730" fill="#111" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700">PHOTO DE LA PÉNICHE</text>
+  <text x="73" y="770" fill="#111" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="2">IMAGE À REMPLACER</text>
+</svg>

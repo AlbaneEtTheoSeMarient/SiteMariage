@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Placeholder photo des mariés 01</title>
+  <desc id="desc">Première image de remplacement pour les photos d’Albane et Théo.</desc>
+  <rect width="800" height="1000" fill="#d8d4ca"/>
+  <rect x="55" y="55" width="690" height="890" fill="none" stroke="#111" stroke-width="2"/>
+  <circle cx="570" cy="280" r="145" fill="#2773f5"/>
+  <path d="M55 700L745 300" stroke="#111" stroke-width="2" opacity=".25"/>
+  <text x="55" y="150" fill="#111" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" letter-spacing="3">PHOTO 01</text>
+  <text x="55" y="820" fill="#111" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700">ALBANE &amp; THÉO</text>
+  <text x="58" y="865" fill="#111" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="2">PHOTO À REMPLACER</text>
+</svg>
