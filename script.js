@@ -1,5 +1,5 @@
 (() => {
-  const accessCode = 'A7F3K9Q2';
+  const accessCode = 'cinqjuin';
   const accessSessionKey = 'albane-theo-access';
   const accessGate = document.querySelector('[data-access-gate]');
   const accessForm = document.querySelector('[data-access-form]');
@@ -27,7 +27,7 @@
       accessForm.addEventListener('submit', (event) => {
         event.preventDefault();
 
-        if (accessInput.value.trim().toUpperCase() === accessCode) {
+        if (accessInput.value.trim().toLowerCase() === accessCode) {
           try {
             window.sessionStorage.setItem(accessSessionKey, 'granted');
           } catch (error) {
