@@ -20,3 +20,13 @@ Style épuré et graphique, dans une style helvetique typographique des années 
 
 ### Hébergement du site
 Site statique déployé avec github pages
+
+
+### Texte cadeau
+
+#### Livre
+
+Nous aurons une petite bilbiothèque à l'entrée de la péniche dans laquelle vous pouvez déposer, si vous le souhaitez, un de vos livres préférés. N'hésitez pas à y incrire un billet doux !
+
+#### Tunasse
+

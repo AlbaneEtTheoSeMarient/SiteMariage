@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Placeholder image liste de mariage 1</title>
+  <desc id="desc">Première image de remplacement pour la section Liste de mariage.</desc>
+  <rect width="800" height="600" fill="#d8d4ca"/>
+  <rect x="45" y="45" width="710" height="510" fill="none" stroke="#111" stroke-width="2"/>
+  <circle cx="600" cy="190" r="105" fill="#426FC7"/>
+  <path d="M45 480L755 120" stroke="#111" stroke-width="2" opacity=".22"/>
+  <text x="45" y="110" fill="#111" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" letter-spacing="3">LISTE DE MARIAGE</text>
+  <text x="45" y="510" fill="#111" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">IMAGE À REMPLACER</text>
+</svg>
